@@ -1,0 +1,48 @@
+<form action="/submit-booking" method="POST">
+    <fieldset>
+        <legend>Thông tin cá nhân</legend>
+        <div>
+            <label for="fullname">Họ và tên:</label>
+            <input type="text" id="fullname" name="fullname" required placeholder="Ví dụ: Nguyễn Văn A">
+        </div>
+        <div>
+            <label for="phone">Số điện thoại:</label>
+            <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="Ví dụ: 0901234567">
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="email@example.com">
+        </div>
+        <div>
+            <label>Giới tính:</label>
+            <input type="radio" id="male" name="gender" value="male" required> <label for="male">Nam</label>
+            <input type="radio" id="female" name="gender" value="female"> <label for="female">Nữ</label>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Thông tin chuyến bay</legend>
+        <div>
+            <label for="flight-date">Ngày khởi hành:</label>
+            <input type="date" id="flight-date" name="flight_date" required min="2026-06-18">
+        </div>
+        <div>
+            <label for="flight-select">Chọn chuyến bay:</label>
+            <select id="flight-select" name="flight_id" required>
+                <option value="" disabled selected>-- Chọn chuyến bay --</option>
+                <option value="VN123">VN123 - Hà Nội đi TP.HCM</option>
+                <option value="VJ456">VJ456 - Hà Nội đi Đà Nẵng</option>
+            </select>
+        </div>
+        <div>
+            <label for="seat-class">Hạng ghế:</label>
+            <select id="seat-class" name="seat_class" required>
+                <option value="economy">Phổ thông</option>
+                <option value="business">Thương gia</option>
+                <option value="first">Hạng nhất</option>
+            </select>
+        </div>
+    </fieldset>
+
+    <button type="submit">Xác nhận đặt vé</button>
+</form>

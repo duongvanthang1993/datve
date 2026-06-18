@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>datve </title>
+</head>
+<body>
+
+<form action="datve" method="post">
+    <fieldset>
+        <legend>thongtindatve</legend>
+        <div>
+            <label for="ten">ho va ten </label>
+            <input type="text" name="123" id="ten" required placeholder="duong van thang">
+        </div>
+        <div>
+            <label for="email">email</label>
+            <input type="text" name="email" id="email" required placeholder="thang@gmail.com" >
+        </div>
+        <div>
+            <label for="sdt">sdt</label>
+            <input type="tel" name="sdt" id="sdt" required pattern="[0-9{10,11}]" maxlength="11" placeholder="121545495">
+        </div>
+        <div>
+            <label for="gioitinh">gioi_tinh</label>
+            <input type="radio" id="male" name="gender" value="male" required> <label for="male">Nam</label>
+            <input type="radio" id="female" name="gender" value="female"> <label for="female">Nữ</label>
+        </div>
+
+    </fieldset>
+    <fieldset>
+        <legend>lichbay</legend>
+        <div>
+            <label for = "begindate">ngay_xuat_phat</label>
+            <input type="date" id="begindate" name="ngay" required min="21-05-2026">
+        </div>
+
+        <div>
+            <label for="ghe">chon may bay</label>
+            <select id="ghe" name = "stt" required>
+                <option value="hang3">hanoi-haiphong</option>
+                <option value="hang2">danang-hcm</option>
+                <option value="hang1"> nhat-vn</option>
+            </select>
+
+        </div>
+        <div>
+            <label for="chuyenbay">chuyenbay</label>
+            <select id="chuyenbay" name="kyhieu" required>
+                <option value="" disabled selected>chon chuye</option>
+                <option value="124">chuyen1</option>
+                <option value="125">chuyen2</option>
+
+            </select>
+        </div>
+
+
+    </fieldset>
+    <button type="submit" >dang ky</button>
+</form>
+</body>
+</html>
